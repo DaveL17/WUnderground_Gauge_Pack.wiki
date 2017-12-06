@@ -30,10 +30,9 @@ gauges.
 There are many different combinations of colors and scales, 
 but all of the gauges are constructed in the same way. You copy 
 images from the Gauge Pack to your Indigo images folders and 
-then add them, in turn, to a control page. Presently, there are 
-a minimum of five components to a complete gauge: Faces, 
-Scales, Indicators, Center Bubbles, and Bezels. Here's an 
-exploded view.  
+then add them, in turn, to a control page. There are multiple
+potential components to a complete gauge: Faces, Scales, 
+Indicators, Center Bubbles, and Bezels. Here's an exploded view.  
 
 ![Exploded View](img/breakdown.png)
 
