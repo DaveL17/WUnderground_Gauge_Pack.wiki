@@ -3,29 +3,29 @@ The WUnderground Plugin Gauge Pack is a series of nested folders
 that contain many, many PNG files that allow users to have the 
 ability to create custom Control Page gauges for select plugin 
 device states. In other words, on the inside, it looks like this:  
+
 ![Folders](img/folders.png)
 
 #### What can you do with it?
 Well, a picture is worth a thousand words. Here's one option:  
+
 ![Sample](img/sample.png)
 
 #### Is it hard to use?
-Not really, but it's not a slam dunk either. Much more detailed 
-usage instructions will be forthcoming once IndigoDomo approves 
-the file in the library.  
+Not really, but it's not a slam dunk either. 
 
 #### What if a value is out of range?
 I've tried to account for that. Here's what an out of range 
 value could look like (note that this is an example and the 
 gauge needle in this instance is *not* out of range.) There are 
 several colors to choose from.  
+
 ![Overage](img/overage.png)
 
 In order to build WUnderground gauges, you will first need to 
-download this file: WUnderground Gauge Pack Within the Archive, 
-you will find a series of nested folders containing PNG files 
-for use in constructing gauges. The top-level folder structure 
-looks like this:
+download the GitHub release, in which  you will find a series 
+of nested folders containing PNG files for use in constructing 
+gauges.
 
 There are many different combinations of colors and scales, 
 but all of the gauges are constructed in the same way. You copy 
@@ -34,6 +34,7 @@ then add them, in turn, to a control page. Presently, there are
 a minimum of five components to a complete gauge: Faces, 
 Scales, Indicators, Center Bubbles, and Bezels. Here's an 
 exploded view.  
+
 ![Exploded View](img/breakdown.png)
 
 In general, most of the images should be copied to the static 
@@ -80,6 +81,7 @@ kph) but sometimes we have values greater than that. In
 instances where the actual wind speed is greater than 40, an 
 indicator will appear on 40 and the needle will be on the mph 
 in excess of 40 (i.e., 40 + 20 = 60 mph). Like this:  
+
 ![Combination](img/combination.png)
 
 Indicator and needle images should be added to the devices 
@@ -122,6 +124,7 @@ face < scale < indicator < bubble < bezel
 
 That way, each consecutive image "covers" the one below it in 
 the pecking order.  
+
 ![Z Order](img/zorder.png)
 
 #### WUnderground Gauges Examples:
@@ -174,6 +177,7 @@ without any of the other gauge components and construct your
 own gauges. Go nuts. For more information on how Indigo 
 analyzes which image to display see this Wiki page: Custom 
 Images.  
+
 ![Button](img/button.png)
 
 If this sounds complicated, don’t worry. Once you get the 
@@ -182,15 +186,3 @@ two of them, you should be able to build successive gauges
 very quickly. Also, please let me know if anything in these 
 instructions could be clarified. They make sense to me, but 
 that doesn’t mean that they make sense to you.
-
-I only have two requests:
-
-First, if you build something custom from the images contained 
-within the WUnderground Gauge Pack, please share your final 
-product in the forums so that others can be inspired.
-
-Second, a fair bit of work has gone into creating this package 
-and I’m making all the graphics free for personal use. 
-However, if you will be using the graphics in a paid install 
-or for other commercial purposes, I ask that you get in touch 
-with me privately and we can work something out.
