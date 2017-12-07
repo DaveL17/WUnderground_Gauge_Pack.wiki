@@ -1,8 +1,11 @@
 #### What is it?
+A collection of images to construct and display gauges on control 
+pages.
+
 The WUnderground Plugin Gauge Pack is a series of nested folders 
 that contain many, many PNG files that allow users to have the 
-ability to create custom Control Page gauges for select plugin 
-device states. In other words, on the inside, it looks like this:  
+ability to create custom Control Page gauges for select device 
+states. In other words, on the inside, it looks like this:  
 
 ![Folders](img/folders.png)
 
