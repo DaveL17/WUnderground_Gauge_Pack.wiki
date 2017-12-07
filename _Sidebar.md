@@ -9,4 +9,5 @@ forum
 [installation](https://github.com/DaveL17/WUnderground_Gauge_Pack/wiki/installation)  
 [requirements](https://github.com/DaveL17/WUnderground_Gauge_Pack/wiki/requirements)  
 [testimonials](https://github.com/DaveL17/WUnderground_Gauge_Pack/wiki/testimonials)  
+[themes](https://github.com/DaveL17/WUnderground_Gauge_Pack/wiki/themes)  
 [tutorials](https://github.com/DaveL17/WUnderground_Gauge_Pack/wiki/tutorials)  
