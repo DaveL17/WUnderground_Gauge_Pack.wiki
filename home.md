@@ -1,3 +1,5 @@
+![Logo](img/WGP_Logo.png)
+
 #### What is it?
 A collection of images to construct and display gauges on Indigo 
 control pages.
