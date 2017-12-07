@@ -1,6 +1,6 @@
 #### What is it?
-A collection of images to construct and display gauges on control 
-pages.
+A collection of images to construct and display gauges on Indigo 
+control pages.
 
 The WUnderground Plugin Gauge Pack is a series of nested folders 
 that contain many, many PNG files that allow users to have the 
