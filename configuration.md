@@ -103,7 +103,7 @@ I’ve included them for those that want to do something else.
 
 All of the graphics are based on an image size of 100x100 
 pixels. This makes it easy to align them. If everything goes 
-right—and I've constructed all the images correctly—it should 
+right—and if I've constructed all the images correctly—it should 
 look good. If something doesn't quite line up, please let me 
 know. 
 
