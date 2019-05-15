@@ -42,7 +42,7 @@ folder. (Gauges obviously could also be linked to variables
 and you would place copies of the indicators in the variables 
 folder.)
 
-```python
+```
 /Library/Applications Support/Perceptive Automation/Indigo 6/IndigoWebServer/images/controls/devices
 /Library/Applications Support/Perceptive Automation/Indigo 6/IndigoWebServer/images/controls/static
 /Library/Applications Support/Perceptive Automation/Indigo 6/IndigoWebServer/images/controls/variables

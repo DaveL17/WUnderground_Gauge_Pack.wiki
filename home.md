@@ -1,4 +1,4 @@
-![Logo](img/WGP_Logo.png)
+![Logo](img/wgp_logo.png)
 
 #### What is it?
 A collection of images to construct and display gauges on Indigo 
